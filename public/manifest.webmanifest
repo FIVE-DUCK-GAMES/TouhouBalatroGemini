@@ -1,0 +1,17 @@
+{
+  "name": "동방패담록 ~ Gensokyo Ante",
+  "short_name": "동방패담록",
+  "description": "동방 프로젝트 × 발라트로 탄막 포커 로그라이크",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f8fb",
+  "theme_color": "#f7f8fb",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
